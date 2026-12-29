@@ -1,0 +1,17 @@
+node_modules
+dist
+.env*
+!.env.example
+scratch
+shared
+library-files
+generated_images
+*.log
+dist-netlify/
+.netlify/
+
+*.zip
+*.pem
+*.key
+supabase/.temp/
+supabase/.branches/
