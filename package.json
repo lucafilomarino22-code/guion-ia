@@ -1,0 +1,28 @@
+{
+  "name": "guion",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --use-env-proxy --use-system-ca --env-file-if-exists=.env.server server/index.js --dev",
+    "build": "vite build",
+    "start": "node --use-env-proxy --use-system-ca --env-file-if-exists=.env.server server/index.js",
+    "test": "node --test --test-isolation=none tests/*.test.js",
+    "build:netlify": "vite build --mode netlify --config vite.netlify.js",
+    "preview": "vite preview --mode netlify --config vite.netlify.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.0",
+    "@fontsource/instrument-serif": "^6.0.0",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "lucide-react": "^1.96.0",
+    "preact": "^10.29.8",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.6"
+  }
+}

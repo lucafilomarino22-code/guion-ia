@@ -1,0 +1,162 @@
+[
+  {
+    "keywords": "dinero gasto mensual finanzas ahorro suscripción pagar cobros presupuesto recibo sueldo",
+    "hook": "Preguntá qué gasto se repite cada mes sin que nadie lo mire.",
+    "development": "Ubicalo en un ejemplo de factura. Mostrá cómo comparar el costo con el uso real y cerrá con una decisión concreta."
+  },
+  {
+    "keywords": "principiante tutorial revisar aprender empezar guía iniciación primera vez pasos",
+    "hook": "Hablale a quien abre la herramienta por primera vez. Ubicá el primer obstáculo.",
+    "development": "Señalá dónde empezar, hacé la operación más simple y mostrá cómo reconocer que salió bien."
+  },
+  {
+    "keywords": "frustración respuesta bloqueo problema estancado alternativa solución servicio cliente",
+    "hook": "Abrí con la frase que repite alguien que ya probó lo habitual sin éxito.",
+    "development": "Descubrí qué lo traba, ensayá otra vía y explicá en qué situación conviene probarla."
+  },
+  {
+    "keywords": "recurso herramienta mejorar aprovechar truco tecnología función celular escondida equipo",
+    "hook": "Mostrá una función útil de algo que la audiencia ya tiene a mano.",
+    "development": "Hacé la misma tarea dos veces. Cambiá solo esa función y nombrá la diferencia que se puede observar."
+  },
+  {
+    "keywords": "prevención seguridad riesgo accidente viaje trabajo camino transporte tránsito imprevisto",
+    "hook": "Situá un imprevisto en medio de un trayecto cotidiano.",
+    "development": "Distinguí qué cambia según el contexto. Ordená los próximos pasos por urgencia y resumí qué conviene recordar."
+  },
+  {
+    "keywords": "responsabilidad trámite demora retraso entrega respuesta denuncia plazo reclamo pendiente",
+    "hook": "Preguntá qué pasa cuando otra persona deja un paso a medias.",
+    "development": "Explicá qué depende de cada parte. Mostrá cómo verificar el estado y por dónde continuar sin exponer datos privados."
+  },
+  {
+    "keywords": "resultado revisión progreso meta final prueba calidad control rendimiento evaluación",
+    "hook": "Contraponé una tarea que figura como terminada con un problema que sigue ahí.",
+    "development": "Repetí una prueba sencilla, encontrá el punto pendiente y contá qué habría que revisar antes de darlo por cerrado."
+  },
+  {
+    "keywords": "checklist lista documentos preparar equipaje mudanza organizar guardar compra viaje trámites",
+    "hook": "Abrí con el objeto que es fácil olvidar justo cuando más se necesita.",
+    "development": "Armá una lista breve en orden de uso. Vinculá cada elemento con el problema que evita y recuperá el primero al final."
+  },
+  {
+    "keywords": "trato respeto límites relaciones trabajo jefe equipo conversación conflicto liderazgo",
+    "hook": "Recreá una frase incómoda que la audiencia reconoce al instante.",
+    "development": "Nombrá el límite que se cruzó. Probá una respuesta concreta en la misma escena y dejá una vía segura para pedir apoyo."
+  },
+  {
+    "keywords": "mental salud estrés agotamiento ansiedad bienestar emociones descanso cansancio presión",
+    "hook": "Usá un gesto cotidiano para contar algo que cuesta decir en voz alta.",
+    "development": "Conectá el gesto con una dificultad sin diagnosticar. Mostrá cómo pedir acompañamiento y terminá con una frase empática."
+  },
+  {
+    "keywords": "error perder borrar fotos archivos mensajes prueba copia respaldo recuperación evidencia",
+    "hook": "Detené la escena justo antes de un error difícil de deshacer.",
+    "development": "Mostrá qué se perdería y por qué importa. Volvé al instante inicial y ejecutá una alternativa que se pueda verificar."
+  },
+  {
+    "keywords": "autocuidado hábitos oficina rutina personal familia equilibrio deporte sueño entrenamiento",
+    "hook": "Señalá una necesidad que queda relegada en una rutina exigente.",
+    "development": "Encontrá un momento real del día para atenderla. Describí un cambio pequeño que se pueda probar en la próxima rutina."
+  },
+  {
+    "keywords": "curiosidad educación ciencia historia datos serie aprender cotidiano porqué explicación",
+    "hook": "Hacé una pregunta inesperada sobre algo que vemos todos los días.",
+    "development": "Mostrá una pista enseguida. Explicá la causa con un ejemplo familiar y volvé a la pregunta con una respuesta completa."
+  },
+  {
+    "keywords": "contrato empleo pagos ingresos presupuesto registro salario freelance cobro condiciones",
+    "hook": "Enfrentá lo acordado con lo que aparece por escrito.",
+    "development": "Señalá un detalle que podría explicar la diferencia. Proponé una pregunta precisa para aclararla antes de decidir."
+  },
+  {
+    "keywords": "tres claves consejos errores tips revisar elegir comprobaciones detectar señales recomendaciones",
+    "hook": "Prometé tres comprobaciones para una decisión concreta y adelantá la primera.",
+    "development": "Aplicá las tres al mismo ejemplo. El último control debe cambiar o confirmar la decisión. Cerrá con el criterio decisivo."
+  },
+  {
+    "keywords": "mito verdad falso realidad creencia cambiar opción permitido posible duda preguntas frecuentes",
+    "hook": "Convertí una creencia común en una pregunta que admita una prueba.",
+    "development": "Presentá un contraejemplo verificable, explicá la condición que cambia la respuesta y probala en una situación cotidiana."
+  },
+  {
+    "keywords": "cancelar servicio baja suscripción reclamar soporte cliente desistir finalizar cuenta",
+    "hook": "Empezá en el punto exacto donde el usuario intenta salir y se traba.",
+    "development": "Describí la vía disponible sin inventar botones ni plazos. Explicá qué constancia buscar y cómo comprobar el resultado."
+  },
+  {
+    "keywords": "aumento factura precio variación estadísticas métricas caida caída ventas rendimiento análisis",
+    "hook": "Mostrá un cambio que llama la atención entre dos momentos comparables.",
+    "development": "Separá el total en partes hasta aislar qué cambió. Diferenciá la causa comprobada de lo que todavía falta averiguar."
+  },
+  {
+    "keywords": "privacidad digital aplicación apps datos redes sociales permisos información personal proteger",
+    "hook": "Preguntá qué información queda guardada después de una acción habitual.",
+    "development": "Elegí un dato concreto. Explicá para qué se usa y cómo revisar el permiso sin mostrar información real de otras personas."
+  },
+  {
+    "keywords": "compra online tienda producto devolución arrepentimiento ecommerce pedido contratación garantía",
+    "hook": "Arrancá justo después de confirmar una compra que genera dudas.",
+    "development": "Rebobiná hasta la condición que importaba revisar. Explicá dónde consultarla y qué opción ofrece en ese caso."
+  },
+  {
+    "keywords": "costo oculto cobertura salud servicios presupuesto comparar gastos dinero cuota ahorro",
+    "hook": "Preguntá cuánto cuesta resolver un imprevisto además del pago habitual.",
+    "development": "Desglosá los gastos de un ejemplo. Revelá qué recurso ya está disponible y qué condición hay que verificar antes de contar con él."
+  },
+  {
+    "keywords": "comunidad pertenencia asociación equipo colectivo trabajo personas ayuda protección cuidar solidaridad",
+    "hook": "Mostrá a alguien que se ocupa de otros y preguntá quién lo acompaña a él.",
+    "development": "Pasá del esfuerzo individual a una acción compartida. Mostrá su efecto en la vida cotidiana y cerrá con una invitación a participar."
+  },
+  {
+    "keywords": "libro booktrailer lectura tráiler recetas cocina curso escuela educación enseñar presentación lanzamiento",
+    "hook": "Abrí con una escena que el futuro lector querría cambiar.",
+    "development": "Revelá el recurso con una muestra de su contenido. Aplicá esa muestra y volvé a la escena inicial para mostrar la transformación."
+  },
+  {
+    "keywords": "inversión esfuerzo tiempo devolución beneficio valor rendimiento productividad resultados",
+    "hook": "Contrastá lo que la persona ya invierte con lo que obtiene a cambio.",
+    "development": "Seguí un mismo objeto desde el esfuerzo hasta el resultado. Localizá una mejora y mostrá cómo evaluarla."
+  },
+  {
+    "keywords": "motivación autonomía libertad decisión personal elegir confianza oportunidad independencia",
+    "hook": "Nombrá algo que le importa al protagonista y que cree fuera de su alcance.",
+    "development": "Encadená frases breves que pasen del deseo a los recursos disponibles. Cerrá con una elección que sí está en sus manos."
+  },
+  {
+    "keywords": "misterio secreto suspenso curiosidad detalle descubrir cine fotografía cámara objeto revelar",
+    "hook": "Abrí con un detalle fuera de contexto que admita dos interpretaciones.",
+    "development": "Ampliá el encuadre con cada pista. Revelá la función del objeto y repetí el primer plano con su significado completo."
+  },
+  {
+    "keywords": "comparativa versus diferencia comparar elegir precio calidad mejor opciones modelos compra",
+    "hook": "Presentá dos opciones que parecen equivalentes a primera vista.",
+    "development": "Probá ambas en la misma situación con dos criterios. Explicá a quién le conviene cada una y cuál es la razón."
+  },
+  {
+    "keywords": "historia personal cambio vida oportunidad empezar transformación antes después decisión relato",
+    "hook": "Mostrá el instante en que el protagonista toma una decisión pequeña.",
+    "development": "Retrocedé para explicar qué estaba en juego. Contá la primera consecuencia y terminá con un gesto que haga visible el cambio."
+  },
+  {
+    "keywords": "negocio local ciudad barrio turismo mapa ubicación viaje cercanía zona distancia comercio",
+    "hook": "Planteá una elección que cambia según el lugar donde esté la persona.",
+    "development": "Compará dos recorridos o necesidades reales. Mostrá cómo comprobar la disponibilidad local y evitá inventar direcciones."
+  },
+  {
+    "keywords": "empresa b2b negocio clientes marketing ventas asesoría servicio equipo proceso solución",
+    "hook": "Abrí con una tarea concreta donde el equipo pierde tiempo o clientes.",
+    "development": "Describí un caso ilustrativo. Identificá el obstáculo, probá un cambio y explicá qué señal permitiría evaluar el resultado."
+  },
+  {
+    "keywords": "testimonio experiencia caso resultado reseña opinión cliente historia emprendedor relato",
+    "hook": "Empezá por la duda que tenía la persona antes de probar algo.",
+    "development": "Contá qué intentó, qué observó y qué aprendió. Usá solo testimonios aportados o identificá la historia como ejemplo ficticio."
+  },
+  {
+    "keywords": "backstage detrás cámaras producción diseño fabricación crear proceso equipo preparación trabajo",
+    "hook": "Mostrá el resultado final y preguntá qué paso invisible hizo la diferencia.",
+    "development": "Volvé al proceso. Mostrá una decisión y la prueba de calidad que la justifica. Cerrá con el mismo detalle del primer plano."
+  }
+]

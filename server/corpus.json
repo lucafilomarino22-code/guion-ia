@@ -1,0 +1,236 @@
+[
+  {
+    "category": "cafe",
+    "keywords": "café cafeína cafetera barista molienda grano filtro taza amargo ácido sabor preparar casa desayuno tostado espresso",
+    "idea": "Cómo encontrar la mejor molienda para preparar café de filtro en casa",
+    "lines": [
+      "¿Cuál de estos cafés te tomarías?",
+      "Mismo grano. Cambié solamente la molienda.",
+      "Prepará dos tazas de filtro. Usá la misma cantidad de café y de agua a la misma temperatura.",
+      "Para la segunda, molé un poco más grueso. Marcá cada taza por debajo y pedile a alguien que las acomode.",
+      "Probá las dos. La marca de abajo te revela qué molienda preferís.",
+      "Probalo mañana con tu café."
+    ]
+  },
+  {
+    "category": "productividad",
+    "keywords": "productividad hábitos mañana rutina organización tiempo procrastinación procrastinar concentración tareas motivación disciplina trabajo enfoque metas objetivos distracciones",
+    "idea": "Un hábito para dejar de procrastinar y empezar a trabajar por la mañana",
+    "lines": [
+      "Hoy empecé a trabajar sin dar vueltas.",
+      "El truco fue una línea que escribí anoche.",
+      "¿Qué cuesta de sentarse a trabajar? A mí, decidir por dónde empezar. Mirá lo que decía mi agenda. «Armar presentación».",
+      "Antes de cerrar la compu lo cambié por «Abrir la primera diapositiva y pegar la foto del prototipo».",
+      "Hoy abrí el archivo, pegué la foto y ya estaba en marcha.",
+      "Dejate una primera acción para mañana."
+    ]
+  },
+  {
+    "category": "cine",
+    "keywords": "cine película películas cámara cineasta rodaje corto suspenso terror montaje escena encuadre grabar edición sonido cinematográfico audiovisual",
+    "idea": "Cómo crear suspenso en una escena de cine con un solo cambio de montaje",
+    "lines": [
+      "Una chica entra a su casa.",
+      "Ahora fijate debajo de la mesa.",
+      "Hay un par de zapatos embarrados. ¿Qué pasa si te muestro esos zapatos antes de que ella abra la puerta?",
+      "Volvamos al principio. Mismos pasos, misma llave, misma puerta. Pero ahora sabés algo que ella todavía ignora.",
+      "Ese segundo que tarda en prender la luz se vuelve eterno.",
+      "Probá invertir dos planos de tu corto."
+    ]
+  },
+  {
+    "category": "viajes",
+    "keywords": "viajes viajar destino turismo turista vacaciones escapada ciudad itinerario ruta recorrer lugares mapa aventura mochilero presupuesto planificación",
+    "idea": "Cómo organizar un viaje de fin de semana sin pasarse el día en traslados",
+    "lines": [
+      "Tres lugares para visitar en una mañana.",
+      "Y un río que te parte el recorrido.",
+      "¿Ves el museo y el mercado? Parecen vecinos en el mapa. Ahora buscá el puente más cercano.",
+      "En este ejemplo, cruzar implica dar toda esa vuelta. Dejá el mercado para mañana y hoy seguí por la costanera.",
+      "Te queda un paseo a pie con dos paradas en la misma orilla.",
+      "Revisá tu ruta en modo peatón."
+    ]
+  },
+  {
+    "category": "mascotas",
+    "keywords": "gato gata gatos gatito felino mascotas animales comportamiento curiosidad cajas cartón juego juguetes jugar esconderse cazar",
+    "idea": "Por qué a los gatos les gustan tanto las cajas de cartón",
+    "lines": [
+      "Le compré una cama a mi gato.",
+      "Adiviná dónde duerme. En el embalaje.",
+      "¿Qué tiene la caja? Bajá la cámara a la altura de sus ojos. Desde acá puede vigilar toda la puerta.",
+      "Y si baja apenas la cabeza, desaparece. A muchos gatos les gusta tener un refugio para observar sin quedar expuestos.",
+      "Le puse la manta de la cama adentro. Ahora tiene un palco.",
+      "¿Qué escondite eligió el tuyo?"
+    ]
+  },
+  {
+    "category": "marketing",
+    "keywords": "marketing marca vender ventas clientes negocio emprendimiento producto servicio redes sociales publicidad anuncios conversión copywriting contenido beneficios audiencia",
+    "idea": "Cómo vender un producto en redes mostrando su beneficio en los primeros segundos",
+    "lines": [
+      "¿Cómo venderías esta mochila en video?",
+      "Yo arrancaría con un vaso de agua.",
+      "Imaginá que querés mostrar un bolsillo impermeable. Meté un papel seco adentro, cerrá el bolsillo y mojá la tela.",
+      "Ahora viene el plano que importa. Sin cortar la toma, abrí el cierre y sacá el papel frente a cámara.",
+      "Si sale seco, acabás de demostrar lo que prometía la etiqueta.",
+      "¿Qué prueba le harías a tu producto?"
+    ]
+  },
+  {
+    "category": "ia",
+    "keywords": "ia inteligencia artificial chatgpt gpt tecnología herramientas automatización prompts prompt asistente modelo generativa ideas contenido creatividad instrucciones respuestas",
+    "idea": "Cómo escribir mejores prompts para que la inteligencia artificial te dé ideas concretas",
+    "lines": [
+      "Le pedí ideas a la inteligencia artificial.",
+      "Me contestó «mostrá tu proceso». ¿Cuál?",
+      "Mirá cómo cambia el pedido si le cuento que hago cerámica y que mis clientes dudan del tamaño de las tazas.",
+      "Ahora le pido tres tomas de cinco segundos que pueda grabar con una mano, sin hablar y sin editar.",
+      "Una idea posible es llenar la taza con una jarrita medidora.",
+      "Sumá una duda real a tu prompt."
+    ]
+  },
+  {
+    "category": "historia",
+    "keywords": "historia personal amor madre papá mamá familia cariño recuerdo emoción anécdota experiencia relato storytelling primera vez miedo superación cambio vida trabajo sueño logro fracaso aprender empezar emprender",
+    "idea": "Historia personal de ficción sobre cómo me animé a abrir mi primer negocio",
+    "lines": [
+      "El primer día abrí el local tarde.",
+      "Llevaba una hora adentro, con la llave puesta.",
+      "¿Y si nadie entraba? Volví a ordenar las tazas, limpié el vidrio y hasta le puse agua a una planta de plástico.",
+      "Entonces alguien golpeó la puerta. Era mi vecina. Quería saber si ya podía pedir un café para llevar.",
+      "Todavía guardo el primer ticket. Un cortado, ocho y cuarto.",
+      "Hoy ella tiene su propia taza."
+    ]
+  },
+  {
+    "category": "fitness",
+    "keywords": "fitness entrenamiento entrenar deporte ejercicio gimnasio correr running actividad física rutina principiantes movimiento caminar caminata constancia motivación empezar",
+    "idea": "Cómo empezar a hacer ejercicio con una caminata corta y fácil de repetir",
+    "lines": [
+      "Me puse las zapatillas para salir a caminar.",
+      "Y programé la vuelta antes de salir.",
+      "¿Cuánto tiempo tenía entre reuniones? Quince minutos. Puse una alarma para que sonara a los cinco y salí a la plaza.",
+      "Cuando sonó, di media vuelta por el mismo camino. Así me quedaron unos minutos para tomar agua antes de conectarme.",
+      "Ahora sé hasta qué esquina puedo llegar en una pausa corta.",
+      "Buscá tu propia esquina esta semana."
+    ]
+  },
+  {
+    "category": "finanzas",
+    "keywords": "finanzas dinero ahorro ahorrar gastos presupuesto economía sueldo suscripciones tarjetas cuotas precios costos comparar compras inversión mensual",
+    "idea": "Cómo saber si te conviene pagar una suscripción mensual o anual",
+    "lines": [
+      "El plan anual parece mucho más barato.",
+      "Hasta que contás los meses que lo usás.",
+      "Hagamos números con un ejemplo. Diez al mes u ochenta al año. ¿Cuántos meses tendrías que usarlo para que convenga?",
+      "Dividí ochenta por diez. Son ocho cuotas. Si lo usás seis meses y después cancelás, pagarías sesenta con el mensual.",
+      "Recién en el noveno mes empezás a ahorrar con el anual.",
+      "Hacé la cuenta antes de renovar."
+    ]
+  },
+  {
+    "category": "salud",
+    "keywords": "salud cobertura médica plan familiar seguro clínica consultorio turno cartilla copago prepaga obra social estudio autorización comparar sede",
+    "idea": "Tres preguntas para comparar coberturas médicas antes de elegir un plan",
+    "lines": [
+      "Tu clínica aparece en los dos planes.",
+      "Pero tiene una sede en cada ciudad.",
+      "¿Cómo sabés si te sirve? Elegí un estudio que necesites y preguntá en qué sede lo cubre cada plan.",
+      "Seguí con dos preguntas. ¿Necesito autorización o tengo que pagar algo? ¿Cuál es el próximo turno disponible en esa dirección?",
+      "Ya podés comparar el mismo estudio por ubicación, condiciones y espera.",
+      "Guardá las preguntas para tu próxima consulta."
+    ]
+  },
+  {
+    "category": "ecommerce",
+    "keywords": "ecommerce tienda online página web compra carrito diseño botón whatsapp pedidos reserva envío sitio móvil usuario experiencia conversión pago",
+    "idea": "Una prueba desde el celular para detectar dónde se pierde una reserva en tu web",
+    "lines": [
+      "Ya elegiste una mesa para el viernes.",
+      "Tocás reservar y aparece el lunes.",
+      "¿Dónde se perdió la fecha? Probá hacer una reserva desde el celular. Mirá qué día figura al pasar al formulario.",
+      "Si vuelve a la fecha de hoy, hacé que el calendario le pase al formulario el día y la hora elegidos.",
+      "Repetí la prueba. Ahora el resumen debería decir viernes a las nueve.",
+      "Revisá ese paso en tu web."
+    ]
+  },
+  {
+    "category": "cocina",
+    "keywords": "receta cocina cocinar comida cena almuerzo fácil rápido pasta fideos salsa ingredientes trucos chef preparar casera",
+    "idea": "El truco para que la salsa se adhiera mejor a la pasta",
+    "lines": [
+      "¿Tu salsa queda al fondo del plato?",
+      "Estás por tirar algo que puede ayudarte.",
+      "Antes de colar los fideos, reservá una taza del agua de cocción. ¿Ves lo turbia que está? Tiene almidón.",
+      "Pasá la pasta a la sartén con la salsa. Agregá un chorrito de esa agua y revolvé mientras termina de cocinarse.",
+      "Levantá un fideo. Cuando la salsa lo cubra, ya podés servir.",
+      "Acordate de la taza la próxima vez."
+    ]
+  },
+  {
+    "category": "danza",
+    "keywords": "danza baile movimiento coreografía cuerpo arte artista poético poesía bailar escenario ficción cortometraje espejo reflejo visual",
+    "idea": "Una historia poética sobre dos bailarinas que parecen un reflejo",
+    "lines": [
+      "Levanté un brazo y ella también.",
+      "Después sonrió antes que yo.",
+      "¿Desde cuándo un reflejo puede adelantarse? Apoyé la palma contra el vidrio y esperé a que hiciera lo mismo.",
+      "Sus dedos cruzaron los míos. Donde yo creía que había un espejo, apenas quedaba una línea de tiza.",
+      "Ella me dio la mano y cruzamos juntas al otro lado.",
+      "Esta vez sonreí primero."
+    ]
+  },
+  {
+    "category": "ciencia",
+    "keywords": "ciencia experimento física curiosidades curiosidad explicación fenómeno agua hielo océano mar nivel naturaleza divulgación planeta cambio climático",
+    "idea": "Un experimento para explicar por qué el hielo flotante y el terrestre afectan distinto al nivel del agua",
+    "lines": [
+      "Este hielo puede subir el nivel del agua.",
+      "El del otro vaso ya está flotando.",
+      "¿Cuál es la diferencia? Poné un cubito en un vaso con agua y otro en un colador sobre el segundo vaso.",
+      "Marcá ambos niveles. Al derretirse, el hielo del colador agrega agua. El que flotaba ya desplazaba su peso en agua.",
+      "En esta prueba con agua dulce, solo sube el segundo nivel.",
+      "Repetí el experimento con dos vasos."
+    ]
+  },
+  {
+    "category": "educacion",
+    "keywords": "estudiar estudio estudiante aprender memoria recordar examen técnicas notas apuntes repaso educación universidad escuela lectura aprendizaje",
+    "idea": "Cómo comprobar si de verdad aprendiste algo antes de un examen",
+    "lines": [
+      "Esta página me la sabía de memoria.",
+      "La tapé y me quedé en blanco.",
+      "¿Cómo distingo reconocer una frase de poder explicarla? Con el libro cerrado, convierto el título en una pregunta.",
+      "Escribo mi respuesta y recién ahí vuelvo al texto. Con otro color agrego lo que me faltó y corrijo los errores.",
+      "Todo lo que quedó en color es mi próximo repaso.",
+      "Probalo con una página de tus apuntes."
+    ]
+  },
+  {
+    "category": "fotografia",
+    "keywords": "grabar videos filmar fotos fotografía retrato celular teléfono móvil smartphone cámara luz ventana iluminación sombras fondo imágenes composición trucos",
+    "idea": "Cómo mejorar los retratos con el celular usando la luz de una ventana",
+    "lines": [
+      "Mirá la sombra debajo de mis ojos.",
+      "Ahora mirá lo que hace esta ventana.",
+      "¿Qué cambió? Apagué la luz del techo y me puse frente a la ventana con luz suave. Sacá una foto ahí.",
+      "Ahora girá un poco la cara hacia un costado. Fijate cómo aparece una sombra suave sobre una de las mejillas.",
+      "Ya tenés dos retratos para elegir. Uno más parejo y otro con más relieve.",
+      "¿Con cuál de los dos te quedás?"
+    ]
+  },
+  {
+    "category": "sostenibilidad",
+    "keywords": "sostenibilidad ambiente reciclaje reciclar basura residuos reutilizar desperdicio ecológico consumo hogar comida alimentos heladera organización",
+    "idea": "Cómo desperdiciar menos comida con una bandeja en la heladera",
+    "lines": [
+      "Encontré tres limones cortados en la heladera.",
+      "Cada uno estaba en un estante distinto.",
+      "¿Cómo evito abrir otro mañana? Puse una bandeja a la altura de los ojos con un cartelito que dice «Usar primero».",
+      "Ahí van los envases abiertos y las sobras bien tapadas, con fecha. Antes de cocinar reviso qué sigue en buen estado.",
+      "Hoy vi los limones, preparé una vinagreta y dejé el cuarto entero.",
+      "Armá tu bandeja antes de hacer compras."
+    ]
+  }
+]

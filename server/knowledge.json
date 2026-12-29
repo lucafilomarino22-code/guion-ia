@@ -1,0 +1,202 @@
+[
+  {
+    "terms": ["revolución francesa", "toma de la bastilla", "caída de la bastilla"],
+    "title": "La Bastilla y la Revolución francesa",
+    "fact": "El 14 de julio de 1789, una multitud tomó la Bastilla en París en busca de armas y pólvora. La fortaleza era un símbolo del poder de la monarquía, aunque ese día solo albergaba a siete prisioneros."
+  },
+  {
+    "terms": ["cleopatra", "cleopatra vii", "pirámides de guiza", "pirámides de giza", "gran pirámide"],
+    "title": "Cleopatra y las pirámides",
+    "fact": "La Gran Pirámide de Guiza se construyó hacia el siglo XXVI a. C. Cleopatra VII murió en el año 30 a. C. Su vida estuvo más cerca del primer alunizaje tripulado, en 1969, que de la construcción de esa pirámide."
+  },
+  {
+    "terms": ["gran muralla china", "muralla china", "gran muralla de china"],
+    "title": "La Gran Muralla china",
+    "fact": "La Gran Muralla reúne fortificaciones que distintas dinastías construyeron y conectaron durante siglos. En algunos tramos se usó tierra apisonada. Muchas de las secciones de ladrillo y piedra que se visitan cerca de Pekín son de la dinastía Ming."
+  },
+  {
+    "terms": ["coliseo romano", "coliseo de roma", "anfiteatro flavio", "gladiadores romanos"],
+    "title": "Lo que había bajo el Coliseo",
+    "fact": "Bajo la arena del Coliseo de Roma había una red de pasillos y cámaras conocida como hipogeo. Un sistema de plataformas elevadoras y trampillas permitía hacer aparecer animales y elementos de escenografía en plena arena."
+  },
+  {
+    "terms": ["gutenberg", "imprenta", "tipos móviles"],
+    "title": "La imprenta de tipos móviles",
+    "fact": "En la China del siglo XI, Bi Sheng ya imprimía con tipos móviles de cerámica. En la Europa del siglo XV, Johannes Gutenberg combinó tipos metálicos reutilizables, tinta y una prensa para producir numerosas copias de una misma página."
+  },
+  {
+    "terms": ["revolución de mayo", "25 de mayo de 1810", "primera junta", "independencia argentina", "independencia de argentina", "9 de julio de 1816", "congreso de tucumán"],
+    "title": "Dos fechas de la historia argentina",
+    "fact": "El 25 de mayo de 1810, la Primera Junta reemplazó al virrey en Buenos Aires. Más de seis años después, el 9 de julio de 1816, el Congreso reunido en Tucumán declaró formalmente la independencia."
+  },
+  {
+    "terms": ["bandera argentina", "bandera de argentina", "manuel belgrano", "día de la bandera argentina"],
+    "title": "El primer izamiento de la bandera argentina",
+    "fact": "Manuel Belgrano hizo izar por primera vez la bandera argentina el 27 de febrero de 1812, junto al río Paraná, en Rosario. El Día de la Bandera se celebra el 20 de junio en recuerdo de su muerte en 1820."
+  },
+  {
+    "terms": ["cataratas del iguazú", "cataratas de iguazú", "garganta del diablo de iguazú"],
+    "title": "Las cataratas del Iguazú",
+    "fact": "El río Iguazú se divide en numerosos brazos al precipitarse por un escalón de roca basáltica entre Argentina y Brasil. El caudal cambia con las lluvias y algunos saltos que se ven separados pueden unirse cuando sube el agua."
+  },
+  {
+    "terms": ["aconcagua", "cumbre más alta de américa", "montaña más alta de américa"],
+    "title": "El Aconcagua",
+    "fact": "El Aconcagua, en la provincia argentina de Mendoza, alcanza unos 6.961 metros sobre el nivel del mar. Es la montaña más alta de América y también la de mayor altitud fuera de Asia."
+  },
+  {
+    "terms": ["glaciar perito moreno", "ruptura del perito moreno", "rompimiento del perito moreno"],
+    "title": "La ruptura del glaciar Perito Moreno",
+    "fact": "Cuando el frente del glaciar alcanza la península de Magallanes, puede bloquear el desagüe del brazo Rico del lago Argentino. El agua acumulada abre un túnel en el hielo y el arco que queda encima puede derrumbarse."
+  },
+  {
+    "terms": ["historia del tango", "origen del tango", "tango argentino", "tango rioplatense"],
+    "title": "Las dos orillas del tango",
+    "fact": "El tango se desarrolló a fines del siglo XIX en las ciudades portuarias de Buenos Aires y Montevideo. En él confluyeron tradiciones musicales y de baile de comunidades afrodescendientes, criollas e inmigrantes europeas."
+  },
+  {
+    "terms": ["torre eiffel", "torre de eiffel"],
+    "title": "La torre Eiffel y el calor",
+    "fact": "La torre Eiffel se inauguró en París en 1889 para la Exposición Universal. Su estructura de hierro se dilata con el calor. Cuando el sol calienta más una cara que la otra, la punta puede inclinarse ligeramente hacia el lado opuesto."
+  },
+  {
+    "terms": ["mona lisa", "monna lisa", "gioconda", "sfumato"],
+    "title": "El rostro de la Gioconda",
+    "fact": "Leonardo da Vinci usó en la Gioconda una técnica conocida como sfumato. Al graduar con suavidad las luces y las sombras alrededor de la boca y de los ojos, dejó los contornos de la expresión sin líneas rígidas."
+  },
+  {
+    "terms": ["guernica de picasso", "guernica de pablo picasso", "cuadro guernica", "pintura guernica"],
+    "title": "El Guernica de Picasso",
+    "fact": "Pablo Picasso pintó el Guernica en 1937, tras el bombardeo de la localidad vasca de Gernika durante la Guerra Civil española. En un lienzo de más de siete metros de ancho, representó figuras humanas y animales en blanco, negro y gris."
+  },
+  {
+    "terms": ["las meninas", "meninas de velázquez"],
+    "title": "El espejo de Las meninas",
+    "fact": "En Las meninas, Diego Velázquez se retrató a la izquierda, delante de un gran lienzo del que solo vemos la parte trasera. Al fondo hay un espejo en el que se reconocen los rostros de Felipe IV y Mariana de Austria."
+  },
+  {
+    "terms": ["la noche estrellada", "noche estrellada de van gogh", "vincent van gogh"],
+    "title": "El paisaje de La noche estrellada",
+    "fact": "Vincent van Gogh pintó La noche estrellada en 1889, en Saint-Rémy-de-Provence. Tomó como punto de partida la vista desde su habitación y añadió un pueblo que no se veía así desde esa ventana."
+  },
+  {
+    "terms": ["fotosíntesis", "oxígeno de las plantas", "cómo se alimentan las plantas"],
+    "title": "El oxígeno de la fotosíntesis",
+    "fact": "Durante la fotosíntesis, las plantas usan energía de la luz para fabricar azúcares a partir de dióxido de carbono y agua. El oxígeno que liberan al aire procede de las moléculas de agua que se separan en el proceso."
+  },
+  {
+    "terms": ["cielo es azul", "cielo azul", "color del cielo", "atardeceres rojos", "atardecer rojo"],
+    "title": "El azul del cielo y el rojo del atardecer",
+    "fact": "Las moléculas del aire dispersan más la luz azul que la roja. Cuando el Sol está cerca del horizonte, su luz atraviesa más atmósfera. Gran parte del azul se dispersa antes de llegar a nuestros ojos y predominan los tonos rojizos."
+  },
+  {
+    "terms": ["flota el hielo", "hielo flota", "hielo en el agua", "densidad del hielo", "lagos se congelan"],
+    "title": "El hielo que flota",
+    "fact": "Al congelarse a presión atmosférica, las moléculas de agua se ordenan en una estructura que ocupa más espacio que la misma masa de agua líquida. Por eso el hielo es menos denso y flota."
+  },
+  {
+    "terms": ["rayos y truenos", "rayo y el trueno", "relámpago", "trueno", "tormenta eléctrica"],
+    "title": "El retraso del trueno",
+    "fact": "Un rayo calienta el aire a su alrededor y provoca una expansión brusca que genera el trueno. La luz del relámpago llega mucho antes que el sonido. A temperatura ambiente, el sonido tarda unos tres segundos en recorrer un kilómetro."
+  },
+  {
+    "terms": ["estaciones del año", "estaciones de la tierra", "inclinación del eje terrestre", "solsticio de verano", "solsticio de invierno"],
+    "title": "El origen de las estaciones",
+    "fact": "El eje de la Tierra está inclinado unos 23,5 grados respecto de la perpendicular al plano de su órbita. Cuando un hemisferio se inclina hacia el Sol, recibe luz más directa y tiene días más largos. El otro atraviesa su invierno."
+  },
+  {
+    "terms": ["gatos", "bigotes de gato", "bigotes del gato", "bigotes de mi gato", "vibrisas de los gatos"],
+    "title": "Los bigotes del gato",
+    "fact": "Los bigotes de los gatos son pelos sensoriales llamados vibrisas. En la base de cada uno hay terminaciones nerviosas que detectan los movimientos del pelo. Eso ayuda al gato a percibir objetos muy cerca del hocico, incluso con poca luz."
+  },
+  {
+    "terms": ["pulpo", "pulpos", "corazones del pulpo"],
+    "title": "Los tres corazones del pulpo",
+    "fact": "El pulpo tiene tres corazones. Dos bombean sangre hacia las branquias y el tercero la distribuye por el resto del cuerpo. Su sangre oxigenada es azul por la hemocianina, una proteína que contiene cobre."
+  },
+  {
+    "terms": ["abejas", "danza de la abeja", "danza del meneo", "abeja melífera"],
+    "title": "La danza de las abejas",
+    "fact": "Las abejas melíferas pueden indicar dónde hallaron alimento mediante una danza en el panal. El ángulo del tramo en que agitan el abdomen comunica la dirección respecto del Sol y su duración da una pista de la distancia."
+  },
+  {
+    "terms": ["cara oculta de la luna", "lado oscuro de la luna", "misma cara de la luna", "rotación de la luna", "la luna gira"],
+    "title": "La cara oculta de la Luna",
+    "fact": "La Luna tarda casi lo mismo en girar sobre su eje que en completar una órbita alrededor de la Tierra. Por eso vemos casi siempre la misma cara. La cara oculta también recibe luz solar."
+  },
+  {
+    "terms": ["planeta marte", "marte es rojo", "planeta rojo", "superficie de marte", "viajar a marte"],
+    "title": "El color de Marte",
+    "fact": "El tono rojizo de Marte proviene de óxidos de hierro presentes en el polvo de su superficie. El viento levanta ese polvo fino y lo mantiene suspendido en la atmósfera, lo que también influye en el color del cielo marciano."
+  },
+  {
+    "terms": ["planeta venus", "día en venus", "rotación de venus", "año en venus"],
+    "title": "El giro de Venus",
+    "fact": "Venus tarda unos 243 días terrestres en girar sobre su eje y unos 225 en dar una vuelta al Sol. Gira en sentido contrario al de la Tierra. Entre un amanecer y el siguiente en Venus pasan unos 117 días terrestres."
+  },
+  {
+    "terms": ["luz del sol", "luz solar en llegar", "velocidad de la luz", "distancia al sol", "distancia entre la tierra y el sol"],
+    "title": "El viaje de la luz solar",
+    "fact": "La luz recorre casi 300.000 kilómetros por segundo en el vacío. Como la Tierra está, en promedio, a unos 150 millones de kilómetros del Sol, vemos su superficie tal como era hace unos ocho minutos y veinte segundos."
+  },
+  {
+    "terms": ["agujero negro", "agujeros negros", "horizonte de sucesos", "horizonte de eventos"],
+    "title": "El borde de un agujero negro",
+    "fact": "El horizonte de sucesos marca el límite a partir del cual ni siquiera la luz puede escapar de un agujero negro. El brillo que se observa a su alrededor puede proceder del gas caliente que orbita fuera de ese límite."
+  },
+  {
+    "terms": ["antibióticos", "antibiótico", "resistencia bacteriana"],
+    "title": "Los antibióticos y las bacterias",
+    "fact": "Los antibióticos actúan contra bacterias. Los virus que causan el resfriado o la gripe quedan fuera de su alcance. La resistencia a los antibióticos aparece en las bacterias, que pueden sobrevivir y multiplicarse pese al tratamiento."
+  },
+  {
+    "terms": ["vacunas", "cómo funciona una vacuna", "memoria inmunitaria", "memoria inmunológica"],
+    "title": "La memoria del sistema inmunitario",
+    "fact": "Las vacunas enseñan al sistema inmunitario a reconocer componentes de un agente infeccioso. Algunas células conservan esa memoria y pueden activar una respuesta más rápida si el organismo vuelve a encontrarse con el agente."
+  },
+  {
+    "terms": ["corazón humano", "latidos del corazón", "sonido del corazón", "válvulas cardíacas"],
+    "title": "Los dos sonidos del corazón",
+    "fact": "Los dos sonidos principales de un latido se asocian al cierre de las válvulas cardíacas. El primero ocurre cuando los ventrículos empiezan a contraerse. El segundo se oye cuando se cierran las válvulas de salida hacia las arterias."
+  },
+  {
+    "terms": ["sueño rem", "fase rem", "movimientos oculares rápidos", "fases del sueño", "etapas del sueño"],
+    "title": "El sueño REM",
+    "fact": "A lo largo de la noche se alternan etapas de sueño REM y no REM. En la fase REM los ojos se mueven con rapidez bajo los párpados y disminuye el tono de muchos músculos. También podemos soñar en otras etapas."
+  },
+  {
+    "terms": ["molienda", "moler café", "moler el café", "café molido", "extracción de café", "extracción del café"],
+    "title": "El tamaño de la molienda",
+    "fact": "Con la misma cantidad de café, una molienda más fina expone más superficie al agua. En una preparación por inmersión, esto suele acelerar la extracción. Se puede comparar manteniendo constantes el agua, la dosis, la temperatura y el tiempo."
+  },
+  {
+    "terms": ["cafeína", "café y sueño", "café quita el sueño", "café despierta"],
+    "title": "La cafeína y la sensación de sueño",
+    "fact": "Mientras estamos despiertos, la adenosina contribuye a la sensación de sueño. La cafeína bloquea temporalmente algunos de sus receptores en el cerebro. Eso puede reducir la somnolencia, aunque la necesidad de dormir siga presente."
+  },
+  {
+    "terms": ["granos de café", "grano de café", "planta de café", "origen del grano de café", "fruto del café", "cereza de café"],
+    "title": "El fruto del cafeto",
+    "fact": "El grano de café es la semilla de un fruto llamado cereza de café. Lo habitual es encontrar dos semillas con una cara plana frente a la otra. Cuando se desarrolla una sola, suele ser redondeada y se conoce como caracolillo."
+  },
+  {
+    "terms": ["gps", "posicionamiento por satélite", "navegación por satélite"],
+    "title": "Cómo calcula el GPS tu posición",
+    "fact": "Un receptor GPS estima la distancia a varios satélites a partir del tiempo que tardan en llegar sus señales. Con señales de al menos cuatro satélites puede calcular su posición en tres dimensiones y corregir el desfase de su reloj."
+  },
+  {
+    "terms": ["código qr", "códigos qr", "lector qr"],
+    "title": "Las esquinas de un código QR",
+    "fact": "En un código QR convencional hay tres cuadrados grandes, uno en cada esquina salvo la inferior derecha. Ayudan al lector a localizar el código y reconocer su orientación. Esa es una de las razones por las que puede leerlo aunque esté girado."
+  },
+  {
+    "terms": ["internet", "cables submarinos", "fibra óptica submarina", "internet entre continentes"],
+    "title": "Internet bajo el mar",
+    "fact": "Gran parte del tráfico de datos entre continentes viaja por cables de fibra óptica tendidos en el fondo del mar. Los datos se transmiten mediante señales de luz y, en trayectos largos, amplificadores distribuidos por el cable refuerzan la señal."
+  },
+  {
+    "terms": ["inteligencia artificial generativa", "ia generativa", "modelos de lenguaje", "modelo de lenguaje", "cómo funciona chatgpt", "cómo funciona la ia"],
+    "title": "Cómo genera texto un modelo de lenguaje",
+    "fact": "Un modelo de lenguaje generativo divide el texto en unidades llamadas tokens, que pueden ser palabras o fragmentos. A partir del contexto, calcula probabilidades para la siguiente unidad. Una frase muy probable también puede contener errores."
+  }
+]

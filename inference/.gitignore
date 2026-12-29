@@ -1,0 +1,7 @@
+/bin/
+/chunks/
+*.gguf
+*.part
+*.tar.gz
+*.log
+/test.*
